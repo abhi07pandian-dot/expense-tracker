@@ -1,0 +1,459 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f6fc;
+    color: #29243b;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: white;
+    padding: 30px 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #eeeaf5;
+    z-index: 10;
+}
+
+.logo {
+    color: #7046d9;
+    font-size: 25px;
+    margin-bottom: 45px;
+}
+
+.menu-title {
+    color: #aaa3b8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin: 20px 0 12px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #777187;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #eee8ff;
+    color: #7046d9;
+    font-weight: bold;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    background: linear-gradient(135deg, #7046d9, #a68af5);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    line-height: 1.6;
+}
+
+.sidebar-bottom p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 35px;
+}
+
+
+/* HEADER */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #9690a4;
+    font-size: 14px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+}
+
+.avatar {
+    background: #7046d9;
+    color: white;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+/* MONTH FILTER */
+
+.filter-container {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 20px rgba(70, 50, 110, 0.05);
+}
+
+.filter-container h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.filter-container p {
+    color: #9992a8;
+    font-size: 12px;
+}
+
+.filter-container input {
+    padding: 12px;
+    border: 1px solid #ded6ee;
+    border-radius: 9px;
+    color: #7046d9;
+    outline: none;
+    cursor: pointer;
+}
+
+
+/* SUMMARY CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(70, 50, 110, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(70, 50, 110, 0.10);
+}
+
+.card-icon {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.card span {
+    font-size: 12px;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #7046d9, #a68af5);
+    color: white;
+}
+
+.income-card h2 {
+    color: #19b887;
+}
+
+.income-card {
+    border-bottom: 4px solid #19b887;
+}
+
+.expense-card h2 {
+    color: #f16b78;
+}
+
+.expense-card {
+    border-bottom: 4px solid #f16b78;
+}
+
+
+/* ANALYTICS */
+
+.analytics-section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: #9992a8;
+    font-size: 13px;
+}
+
+.charts-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(70, 50, 110, 0.05);
+    min-width: 0;
+    transition: 0.3s;
+}
+
+.chart-card:hover {
+    transform: translateY(-4px);
+}
+
+.chart-card h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.chart-card p {
+    color: #9992a8;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.chart-wrapper {
+    position: relative;
+    width: 100%;
+    height: 260px;
+}
+
+.monthly-chart {
+    grid-column: span 2;
+}
+
+.monthly-chart .chart-wrapper {
+    height: 300px;
+}
+
+
+/* TRANSACTIONS */
+
+.transaction-section {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(70, 50, 110, 0.05);
+}
+
+button {
+    background: #7046d9;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5731b5;
+    transform: scale(1.03);
+}
+
+.empty-message {
+    text-align: center;
+    padding: 35px;
+    color: #9992a8;
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    border-bottom: 1px solid #f0edf5;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.transaction-item:hover {
+    background: #faf9ff;
+    border-radius: 10px;
+}
+
+.transaction-item h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.transaction-item p {
+    color: #9992a8;
+    font-size: 11px;
+}
+
+.transaction-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.income {
+    color: #19b887;
+}
+
+.expense {
+    color: #f16b78;
+}
+
+.delete-btn {
+    background: #fff0f1;
+    color: #e45c6c;
+    padding: 8px 12px;
+    font-size: 11px;
+}
+
+.delete-btn:hover {
+    background: #e45c6c;
+    color: white;
+    transform: none;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: #9992a8;
+    font-size: 12px;
+    padding: 25px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .charts-container {
+        grid-template-columns: 1fr;
+    }
+
+    .monthly-chart {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        gap: 15px;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .profile {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .transaction-section {
+        padding: 18px;
+    }
+
+    .transaction-item {
+        flex-wrap: wrap;
+    }
+
+    .transaction-right {
+        flex-wrap: wrap;
+    }
+
+}

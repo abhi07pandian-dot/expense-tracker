@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpendWise | Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">✦ SpendWise</h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="#dashboard" class="active">▦ Dashboard</a>
+        <a href="#transactions">↔ Transactions</a>
+        <a href="#analytics">◷ Analytics</a>
+
+        <p class="menu-title">GENERAL</p>
+
+        <a href="#dashboard">⚙ Overview</a>
+
+        <div class="sidebar-bottom">
+            <h3>Spend Smart!</h3>
+            <p>Track today. Save for tomorrow.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content" id="dashboard">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's your financial overview.</p>
+            </div>
+
+            <div class="profile">
+                <span>🔔</span>
+                <div class="avatar">A</div>
+                <span>Abhi</span>
+            </div>
+
+        </header>
+
+
+        <!-- MONTH FILTER -->
+
+        <section class="filter-container">
+
+            <div>
+                <h3>Financial Overview</h3>
+                <p>Choose a month to view your finances</p>
+            </div>
+
+            <input type="month" id="monthFilter">
+
+        </section>
+
+
+        <!-- SUMMARY CARDS -->
+
+        <section class="cards">
+
+            <div class="card balance-card">
+                <div class="card-icon">💰</div>
+                <p>Total Balance</p>
+                <h2 id="balance">₹0.00</h2>
+                <span>Available balance</span>
+            </div>
+
+            <div class="card income-card">
+                <div class="card-icon">📈</div>
+                <p>Total Income</p>
+                <h2 id="income">₹0.00</h2>
+                <span>Money received</span>
+            </div>
+
+            <div class="card expense-card">
+                <div class="card-icon">📉</div>
+                <p>Total Expenses</p>
+                <h2 id="expense">₹0.00</h2>
+                <span>Money spent</span>
+            </div>
+
+        </section>
+
+
+        <!-- ANALYTICS -->
+
+        <section class="analytics-section" id="analytics">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Financial Analytics</h2>
+                    <p>Understand your spending habits visually.</p>
+                </div>
+            </div>
+
+            <div class="charts-container">
+
+                <div class="chart-card">
+
+                    <h3>Income vs Expenses</h3>
+                    <p>Compare your money flow</p>
+
+                    <div class="chart-wrapper">
+                        <canvas id="incomeExpenseChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-card">
+
+                    <h3>Expense Breakdown</h3>
+                    <p>Where does your money go?</p>
+
+                    <div class="chart-wrapper">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-card monthly-chart">
+
+                    <h3>Monthly Spending Trend</h3>
+                    <p>Track your expenses over the last six months</p>
+
+                    <div class="chart-wrapper">
+                        <canvas id="monthlyChart"></canvas>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSACTION SECTION -->
+
+        <section class="transaction-section" id="transactions">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Recent Transactions</h2>
+                    <p>Keep track of your daily activities.</p>
+                </div>
+
+                <button id="addButton">
+                    + Add Transaction
+                </button>
+
+            </div>
+
+            <div id="transactionList">
+
+                <p class="empty-message">
+                    No transactions yet. Start adding your expenses!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>© 2026 SpendWise. Manage your money wisely.</p>
+        </footer>
+
+    </main>
+
+
+    <!-- CHART.JS LIBRARY -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
